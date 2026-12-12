@@ -1,265 +1,1180 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Abdallah Ahmed — Software Engineer, Odoo Developer and Python Backend Developer.">
-  <title>Abdallah Ahmed | Software Engineer</title>
+  <meta name="description" content="Abdallah Ahmed — Software Engineer specializing in Odoo ERP development, Python backend engineering, full-stack web apps, and n8n business automation.">
+  <meta name="keywords" content="Abdallah Ahmed, Software Engineer, Odoo Developer, Python Backend Developer, Django REST Framework, n8n Automation, ERP Developer, Cairo Egypt">
+  <meta name="author" content="Abdallah Ahmed">
+  <meta name="theme-color" content="#0A0D13" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://engabdalah.github.io/abdallah-cv/">
+  <meta property="og:title" content="Abdallah Ahmed | Software Engineer · Odoo &amp; Python Backend">
+  <meta property="og:description" content="Building reliable ERP solutions, Python backend systems, API integrations, and n8n automation workflows that turn business requirements into maintainable software.">
+  <meta property="og:image" content="https://engabdalah.github.io/abdallah-cv/image/abdallah-portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abdallah Ahmed | Software Engineer · Odoo &amp; Python Backend">
+  <meta name="twitter:description" content="Software Engineer specializing in Odoo ERP, Python/Django backends, full-stack delivery, and business workflow automation.">
+  <meta name="twitter:image" content="https://engabdalah.github.io/abdallah-cv/image/abdallah-portrait.jpg">
+
+  <link rel="canonical" href="https://engabdalah.github.io/abdallah-cv/">
+  <title>Abdallah Ahmed — Software Engineer | Odoo ERP &amp; Python Backend</title>
+
+  <!-- Fonts: Preconnect + Lean Weight Subset -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="./image/abdallah_ahmed187N.ai.jpeg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Optimized Favicon -->
+  <link rel="icon" type="image/png" href="./image/favicon.png">
+  <link rel="apple-touch-icon" href="./image/favicon.png">
+
+  <!-- Prevent Theme Flash Before First Paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
   <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) for Search & Recruiter Discovery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdallah Ahmed",
+    "jobTitle": "Software Engineer",
+    "description": "Software Engineer specializing in Odoo ERP development, Python backend engineering, full-stack web applications, and business workflow automation.",
+    "url": "https://engabdalah.github.io/abdallah-cv/",
+    "image": "https://engabdalah.github.io/abdallah-cv/image/abdallah-portrait.jpg",
+    "email": "mailto:abdalah263200@gmail.com",
+    "telephone": "+201153110580",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Benha University — Faculty of Engineering"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "187n.ai"
+    },
+    "sameAs": [
+      "https://github.com/EngAbdalah",
+      "https://www.linkedin.com/in/abdalah-ahmed-867249215/"
+    ],
+    "knowsAbout": [
+      "Odoo ERP Development",
+      "Python",
+      "Django REST Framework",
+      "PostgreSQL",
+      "n8n Workflow Automation",
+      "React",
+      "Flutter",
+      "Docker"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#top">AA</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-    </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☾</button>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Abdallah Ahmed — Back to top">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-text">
+          <span class="brand-name">Abdallah Ahmed</span>
+          <span class="brand-sub">Software Engineer</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#services" data-nav="services">Services</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#education" data-nav="education">Education</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">
+          <span>Let's Talk</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 10h10M11 6l4 4-4 4"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy">
-        <p class="eyebrow">SOFTWARE ENGINEER · ODOO · PYTHON</p>
-        <h1>Abdallah<br><span>Ahmed</span></h1>
-        <p class="hero-role">Software Engineer | Odoo Developer | Python Backend Developer</p>
-        <p class="hero-text">
-          I build reliable ERP solutions, backend systems, integrations, and automation workflows
-          that turn business requirements into maintainable software.
-        </p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:abdalah263200@gmail.com">Contact Me</a>
-          <a class="btn secondary" href="https://github.com/EngAbdalah" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/abdalah-ahmed-867249215/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#about" data-mobile-link><span class="mono-idx">01</span>About</a>
+      <a href="#services" data-mobile-link><span class="mono-idx">02</span>Services</a>
+      <a href="#experience" data-mobile-link><span class="mono-idx">03</span>Experience</a>
+      <a href="#projects" data-mobile-link><span class="mono-idx">04</span>Projects</a>
+      <a href="#skills" data-mobile-link><span class="mono-idx">05</span>Skills</a>
+      <a href="#education" data-mobile-link><span class="mono-idx">06</span>Education</a>
+      <a href="#contact" data-mobile-link><span class="mono-idx">07</span>Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a class="btn btn-primary btn-block" href="#contact" data-mobile-link>Start a Conversation</a>
+      <div class="mobile-social-row">
+        <a href="https://github.com/EngAbdalah" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/abdalah-ahmed-867249215/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://wa.me/201153110580?text=Hi%20Abdallah%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
       </div>
+    </div>
+  </aside>
 
-      <aside class="hero-card">
-        <div class="avatar">
-          <img src="./image/abdallah_ahmed187N.ai.jpeg" alt="Abdallah Ahmed" class="photo">
+  <main id="main">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="top" class="hero section">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Time, Remote &amp; Freelance Opportunities</span>
+          </div>
+
+          <p class="eyebrow reveal">SOFTWARE ENGINEER · ODOO ERP · PYTHON BACKEND</p>
+
+          <h1 class="hero-title reveal">
+            Abdallah <span class="title-accent">Ahmed</span>
+          </h1>
+
+          <p class="hero-role reveal">
+            Software Engineer &amp; Odoo Developer crafting reliable ERP solutions, backend architectures, and workflow automations.
+          </p>
+
+          <p class="hero-text reveal">
+            I partner with engineering teams and growing businesses to turn complex operational requirements into clean, maintainable software — from custom Odoo modules and Django REST APIs to n8n integrations and full-stack web platforms.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#contact">
+              <span>Hire / Contact Me</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 10h10M11 6l4 4-4 4"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#projects">
+              <span>Explore Projects</span>
+            </a>
+            <button type="button" class="btn btn-ghost" id="printCvBtn" title="Save or print a clean CV copy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9V2h12v7"></path>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Save / Print CV</span>
+            </button>
+          </div>
+
+          <!-- Key Verified Highlights -->
+          <div class="hero-metrics reveal" aria-label="Career highlights">
+            <div class="metric-item">
+              <strong class="metric-value">2+ Yrs</strong>
+              <span class="metric-label">Production Engineering</span>
+            </div>
+            <div class="metric-item">
+              <strong class="metric-value">4 Roles</strong>
+              <span class="metric-label">ERP, Backend, Auto &amp; QA</span>
+            </div>
+            <div class="metric-item">
+              <strong class="metric-value">Odoo &amp; Python</strong>
+              <span class="metric-label">Core Specialization</span>
+            </div>
+            <div class="metric-item">
+              <strong class="metric-value">B.Sc. + ITI</strong>
+              <span class="metric-label">Benha Univ. &amp; Full-Stack</span>
+            </div>
+          </div>
         </div>
-        <div>
-          <strong>Open to opportunities</strong>
-          <p>Remote & hybrid roles</p>
-        </div>
-        <div class="contact-list">
-          <a href="mailto:abdalah263200@gmail.com">abdalah263200@gmail.com</a>
-          <span>Cairo, Egypt</span>
-          <span>+20 115 311 0580</span>
-          <span>Military Service: Completed</span>
-        </div>
-      </aside>
+
+        <!-- Executive Profile Card -->
+        <aside class="profile-card reveal" aria-label="Profile overview and quick contact">
+          <div class="profile-photo-wrap">
+            <picture>
+              <source srcset="./image/abdallah-portrait.webp" type="image/webp">
+              <img
+                src="./image/abdallah-portrait.jpg"
+                alt="Portrait of Abdallah Ahmed, Software Engineer"
+                class="profile-photo"
+                width="720"
+                height="720"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </picture>
+            <div class="profile-photo-badge">
+              <span class="badge-label">Currently at</span>
+              <strong>187n.ai · Remote</strong>
+            </div>
+          </div>
+
+          <div class="profile-body">
+            <div class="profile-facts">
+              <div class="fact-row">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <div class="fact-text">
+                  <span class="fact-label">Location</span>
+                  <strong>Cairo, Egypt · Remote &amp; Hybrid</strong>
+                </div>
+              </div>
+
+              <div class="fact-row">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+                </span>
+                <div class="fact-text fact-copy-wrap">
+                  <div>
+                    <span class="fact-label">Email</span>
+                    <a href="mailto:abdalah263200@gmail.com" class="fact-link">abdalah263200@gmail.com</a>
+                  </div>
+                  <button type="button" class="copy-chip" data-copy="abdalah263200@gmail.com" aria-label="Copy email address" title="Copy email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="fact-row">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </span>
+                <div class="fact-text">
+                  <span class="fact-label">Phone / WhatsApp</span>
+                  <a href="tel:+201153110580" class="fact-link">+20 115 311 0580</a>
+                </div>
+              </div>
+
+              <div class="fact-row">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                </span>
+                <div class="fact-text">
+                  <span class="fact-label">Military Service</span>
+                  <strong>Completed</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-socials">
+              <a class="social-pill" href="https://github.com/EngAbdalah" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.75c-1.09-.75.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.61c-2.66-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.17s1-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 0 1 .12 3.17 4.64 4.64 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.49 5.92a2.87 2.87 0 0 1 .82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"></path></svg>
+                <span>GitHub</span>
+              </a>
+              <a class="social-pill" href="https://www.linkedin.com/in/abdalah-ahmed-867249215/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a class="social-pill social-pill-whatsapp" href="https://wa.me/201153110580?text=Hi%20Abdallah%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
     </section>
 
+    <!-- ==================== 01. ABOUT ==================== -->
     <section id="about" class="section">
-      <div class="section-heading">
-        <span>01</span><h2>About</h2>
-      </div>
-      <div class="about-grid">
-        <p class="lead">
-          Software Engineer with over two years of professional experience spanning ERP development,
-          Python backend engineering, and software quality assurance.
-        </p>
-        <p>
-          Specialized in Odoo module development and customization, building business workflows across
-          patient, inventory, and administrative processes using Python, XML, and PostgreSQL.
-          Experienced in full-stack delivery with Django REST Framework and React, including
-          authentication, payment flows, and REST API integration.
-        </p>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / PROFILE</span>
+          <h2>Engineering software that bridges business logic and reliability</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              Software Engineer with over two years of professional experience spanning ERP development, Python backend engineering, business automation, and software quality assurance.
+            </p>
+            <p>
+              Specialized in <strong>Odoo module development and customization</strong>, building streamlined business workflows across patient, inventory, and administrative operations using Python, XML, and PostgreSQL.
+            </p>
+            <p>
+              Experienced in full-stack delivery with <strong>Django REST Framework and React</strong> — covering token authentication, payment and donation flows, REST API integrations, and production n8n automation pipelines backed by a strong QA foundation in data accuracy and integrity.
+            </p>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+              </div>
+              <div>
+                <h3>ERP &amp; Workflow Architecture</h3>
+                <p>Custom Odoo models, role-based access rules, dynamic forms, and PostgreSQL query optimization built for real daily operations.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              </div>
+              <div>
+                <h3>APIs, Full-Stack &amp; Automation</h3>
+                <p>End-to-end Python backends, React interfaces, webhook sync, and n8n workflows that eliminate repetitive manual data entry.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <div>
+                <h3>Quality-First Execution</h3>
+                <p>Backed by hands-on QA engineering experience — prioritizing data integrity, clear documentation, and reliable production handovers.</p>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="services" class="section">
-      <div class="section-heading">
-        <span>02</span><h2>Services</h2>
-      </div>
-      <p class="lead" style="margin-bottom: 2rem;">What I can do for you — from ERP systems to mobile apps and cloud infrastructure.</p>
-      <div class="services-grid">
-        <article class="service-card">
-          <div class="service-icon">⚙️</div>
-          <h3>Odoo / ERP Development</h3>
-          <p>Custom Odoo module development, workflow automation, dynamic forms, views, models, and role-based access rights tailored to your business processes.</p>
-          <div class="tags"><span>Odoo</span><span>Python</span><span>XML</span><span>PostgreSQL</span></div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🐍</div>
-          <h3>Python Backend Development</h3>
-          <p>REST APIs, backend systems, and microservices using Django REST Framework, Flask, and Python — including authentication, payment flows, and data management.</p>
-          <div class="tags"><span>Django</span><span>DRF</span><span>Flask</span><span>REST API</span></div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">📱</div>
-          <h3>Flutter Mobile Development</h3>
-          <p>Cross-platform mobile applications with clean UI, responsive layouts, API integration, state management, and maintainable code architecture.</p>
-          <div class="tags"><span>Flutter</span><span>Dart</span><span>REST API</span><span>Responsive UI</span></div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🌐</div>
-          <h3>Full-Stack Web Development</h3>
-          <p>End-to-end web applications combining Django REST backends with React frontends — from authentication and databases to polished user interfaces.</p>
-          <div class="tags"><span>Django</span><span>React</span><span>PostgreSQL</span><span>JWT</span></div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🔄</div>
-          <h3>Business Automation & Integration</h3>
-          <p>Automated workflows using n8n, REST API integrations, webhook synchronization, and reporting dashboards that eliminate manual data entry.</p>
-          <div class="tags"><span>n8n</span><span>APIs</span><span>Webhooks</span><span>Dashboards</span></div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🚀</div>
-          <h3>DevOps & Cloud</h3>
-          <p>Docker containerization, Linux administration, CI/CD pipelines, Git workflows, and cloud deployment to keep your applications running reliably.</p>
-          <div class="tags"><span>Docker</span><span>Linux</span><span>Git</span><span>CI/CD</span></div>
-        </article>
+    <!-- ==================== 02. SERVICES ==================== -->
+    <section id="services" class="section section-tinted">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">02 / SERVICES</span>
+            <h2>How I Can Help Your Team</h2>
+          </div>
+          <p class="section-subtitle">
+            From tailored Odoo ERP systems and Python backends to cross-platform mobile apps, automation workflows, and cloud deployment.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <span class="card-num">01</span>
+            </div>
+            <h3>Odoo / ERP Development</h3>
+            <p>Custom Odoo module development, workflow automation, dynamic forms, views, models, and role-based access rights tailored to your business processes.</p>
+            <div class="tags">
+              <span>Odoo</span><span>Python</span><span>XML</span><span>PostgreSQL</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="Odoo / ERP Project">
+              <span>Discuss ERP project</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg>
+              </div>
+              <span class="card-num">02</span>
+            </div>
+            <h3>Python Backend Development</h3>
+            <p>REST APIs, backend systems, and microservices using Django REST Framework, Flask, and Python — including authentication, payment flows, and data management.</p>
+            <div class="tags">
+              <span>Django</span><span>DRF</span><span>Flask</span><span>REST API</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="Python Backend / API">
+              <span>Discuss backend project</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+              </div>
+              <span class="card-num">03</span>
+            </div>
+            <h3>Flutter Mobile Development</h3>
+            <p>Cross-platform mobile applications with clean UI, responsive layouts, API integration, state management, and maintainable code architecture.</p>
+            <div class="tags">
+              <span>Flutter</span><span>Dart</span><span>REST API</span><span>Responsive UI</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="Flutter Mobile App">
+              <span>Discuss mobile app</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
+              </div>
+              <span class="card-num">04</span>
+            </div>
+            <h3>Full-Stack Web Development</h3>
+            <p>End-to-end web applications combining Django REST backends with React frontends — from authentication and databases to polished user interfaces.</p>
+            <div class="tags">
+              <span>Django</span><span>React</span><span>PostgreSQL</span><span>JWT</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="Full-Stack Web App">
+              <span>Discuss web platform</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path></svg>
+              </div>
+              <span class="card-num">05</span>
+            </div>
+            <h3>Business Automation &amp; Integration</h3>
+            <p>Automated workflows using n8n, REST API integrations, webhook synchronization, and reporting dashboards that eliminate manual data entry.</p>
+            <div class="tags">
+              <span>n8n</span><span>APIs</span><span>Webhooks</span><span>Dashboards</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="n8n Automation & Integration">
+              <span>Discuss automation</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+              </div>
+              <span class="card-num">06</span>
+            </div>
+            <h3>DevOps &amp; Cloud</h3>
+            <p>Docker containerization, Linux administration, CI/CD pipelines, Git workflows, and cloud deployment to keep your applications running reliably.</p>
+            <div class="tags">
+              <span>Docker</span><span>Linux</span><span>Git</span><span>CI/CD</span>
+            </div>
+            <a href="#contact" class="card-cta" data-select-topic="DevOps & Cloud">
+              <span>Discuss infrastructure</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- ==================== 03. EXPERIENCE ==================== -->
     <section id="experience" class="section">
-      <div class="section-heading">
-        <span>03</span><h2>Experience</h2>
-      </div>
-
-      <div class="timeline">
-        <article class="job">
-          <div class="job-meta"><span>May 2026 — Present</span><span>Remote</span></div>
-          <div class="job-content">
-            <h3>Software Engineer</h3><p class="company">187n.ai</p>
-            <ul>
-              <li>Build and deploy automated workflows in n8n, integrating internal systems with third-party APIs.</li>
-              <li>Design client-facing dashboards that consolidate operational data into useful business metrics.</li>
-              <li>Integrate REST APIs and webhooks to synchronize data and eliminate manual data entry.</li>
-              <li>Translate client requirements into automation and reporting solutions through production handover.</li>
-              <li>Monitor, troubleshoot, and maintain live automation workflows to improve execution reliability.</li>
-            </ul>
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">03 / CAREER TIMELINE</span>
+            <h2>Work Experience</h2>
           </div>
-        </article>
 
-        <article class="job">
-          <div class="job-meta"><span>Aug 2025 — May 2026</span><span>Cairo, Egypt</span></div>
-          <div class="job-content">
-            <h3>Odoo Developer</h3><p class="company">Adevx</p>
-            <ul>
-              <li>Developed and customized Odoo modules using Python and XML for client-specific requirements.</li>
-              <li>Implemented automated workflows and validation rules to reduce repetitive administrative work.</li>
-              <li>Configured views, models, and access rights for role-based business processes.</li>
-              <li>Optimized PostgreSQL queries and module logic to improve reports and responsiveness.</li>
-              <li>Diagnosed technical issues and documented module behavior and configuration changes.</li>
-            </ul>
+          <div class="filter-bar" role="group" aria-label="Filter experience by specialization">
+            <button type="button" class="filter-pill is-active" data-exp-filter="all" aria-pressed="true">All Roles <span class="count">4</span></button>
+            <button type="button" class="filter-pill" data-exp-filter="automation" aria-pressed="false">Automation &amp; APIs</button>
+            <button type="button" class="filter-pill" data-exp-filter="erp" aria-pressed="false">Odoo / ERP</button>
+            <button type="button" class="filter-pill" data-exp-filter="qa" aria-pressed="false">Quality</button>
           </div>
-        </article>
+        </div>
 
-        <article class="job">
-          <div class="job-meta"><span>Aug 2024 — Nov 2024</span><span>Cairo, Egypt</span></div>
-          <div class="job-content">
-            <h3>Odoo Developer</h3><p class="company">Resalasoft</p>
-            <ul>
-              <li>Built and extended Odoo modules in Python and XML for ERP customizations.</li>
-              <li>Created custom forms, views, and business rules that automated operational processes.</li>
-              <li>Maintained existing Odoo implementations and resolved defects.</li>
-              <li>Translated functional requirements into technical specifications.</li>
-            </ul>
-          </div>
-        </article>
+        <div class="timeline" id="experienceTimeline">
+          <!-- Role 1 -->
+          <article class="timeline-item is-current reveal" data-exp-category="automation">
+            <div class="timeline-rail" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="role-badges">
+                    <span class="badge badge-live">Current Role</span>
+                    <span class="badge">Automation &amp; APIs</span>
+                  </div>
+                  <h3>Software Engineer</h3>
+                  <p class="company-line">
+                    <strong>187n.ai</strong>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Remote</span>
+                  </p>
+                </div>
+                <div class="timeline-period">
+                  <span class="period-date">May 2026 — Present</span>
+                </div>
+              </div>
+              <ul class="impact-list">
+                <li>Build and deploy automated workflows in <strong>n8n</strong>, integrating internal systems with third-party APIs.</li>
+                <li>Design client-facing dashboards that consolidate operational data into actionable business metrics.</li>
+                <li>Integrate REST APIs and webhooks to synchronize data and eliminate repetitive manual data entry.</li>
+                <li>Translate client requirements into end-to-end automation and reporting solutions through production handover.</li>
+                <li>Monitor, troubleshoot, and maintain live automation workflows to improve execution reliability.</li>
+              </ul>
+              <div class="tags">
+                <span>n8n</span><span>REST APIs</span><span>Webhooks</span><span>Dashboards</span><span>Automation</span>
+              </div>
+            </div>
+          </article>
 
-        <article class="job">
-          <div class="job-meta"><span>Jan 2024 — Aug 2024</span><span>Cairo, Egypt</span></div>
-          <div class="job-content">
-            <h3>Quality Engineer</h3><p class="company">Z2Data</p>
-            <ul>
-              <li>Executed QA processes to verify the accuracy and integrity of data-driven software products.</li>
-            </ul>
-          </div>
-        </article>
+          <!-- Role 2 -->
+          <article class="timeline-item reveal" data-exp-category="erp">
+            <div class="timeline-rail" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="role-badges">
+                    <span class="badge">Odoo / ERP</span>
+                  </div>
+                  <h3>Odoo Developer</h3>
+                  <p class="company-line">
+                    <strong>Adevx</strong>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Cairo, Egypt</span>
+                  </p>
+                </div>
+                <div class="timeline-period">
+                  <span class="period-date">Aug 2025 — May 2026</span>
+                </div>
+              </div>
+              <ul class="impact-list">
+                <li>Developed and customized Odoo modules using <strong>Python and XML</strong> for client-specific operational requirements.</li>
+                <li>Implemented automated workflows and validation rules to reduce repetitive administrative work.</li>
+                <li>Configured views, models, and access rights for structured, role-based business processes.</li>
+                <li>Optimized <strong>PostgreSQL queries</strong> and module logic to improve report generation and system responsiveness.</li>
+                <li>Diagnosed technical issues and documented module behavior and configuration changes.</li>
+              </ul>
+              <div class="tags">
+                <span>Odoo</span><span>Python</span><span>XML</span><span>PostgreSQL</span><span>Role-Based Access</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item reveal" data-exp-category="erp">
+            <div class="timeline-rail" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="role-badges">
+                    <span class="badge">Odoo / ERP</span>
+                  </div>
+                  <h3>Odoo Developer</h3>
+                  <p class="company-line">
+                    <strong>Resalasoft</strong>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Cairo, Egypt</span>
+                  </p>
+                </div>
+                <div class="timeline-period">
+                  <span class="period-date">Aug 2024 — Nov 2024</span>
+                </div>
+              </div>
+              <ul class="impact-list">
+                <li>Built and extended Odoo modules in Python and XML for tailored ERP customizations.</li>
+                <li>Created custom forms, views, and business rules that automated core operational processes.</li>
+                <li>Maintained existing Odoo implementations and resolved production defects.</li>
+                <li>Translated functional stakeholder requirements into clear technical specifications.</li>
+              </ul>
+              <div class="tags">
+                <span>Odoo</span><span>Python</span><span>XML</span><span>Custom Views</span><span>ERP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="timeline-item reveal" data-exp-category="qa">
+            <div class="timeline-rail" aria-hidden="true">
+              <span class="timeline-node"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="role-badges">
+                    <span class="badge">Quality Assurance</span>
+                  </div>
+                  <h3>Quality Engineer</h3>
+                  <p class="company-line">
+                    <strong>Z2Data</strong>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Cairo, Egypt</span>
+                  </p>
+                </div>
+                <div class="timeline-period">
+                  <span class="period-date">Jan 2024 — Aug 2024</span>
+                </div>
+              </div>
+              <ul class="impact-list">
+                <li>Executed structured QA processes to verify the accuracy, validation rules, and integrity of data-driven software products.</li>
+              </ul>
+              <div class="tags">
+                <span>Manual Testing</span><span>Data Validation</span><span>Data Integrity</span><span>Debugging</span>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="section-heading">
-        <span>04</span><h2>Selected Projects</h2>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-number">01</div>
-          <h3>Crowdfunding Platform</h3>
-          <p class="stack">Django · DRF · React · PostgreSQL · JWT · REST API</p>
-          <p>Full-stack platform for campaign creation, browsing, donations, authentication, and administration.</p>
-          <ul>
-            <li>Token-based authentication</li>
-            <li>Donation flow and project lifecycle</li>
-            <li>React frontend with Django REST backend</li>
-          </ul>
-        </article>
+    <!-- ==================== 04. PROJECTS ==================== -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">04 / SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+          </div>
 
-        <article class="project-card">
-          <div class="project-number">02</div>
-          <h3>Hospital Management System</h3>
-          <p class="stack">Odoo · Python · XML · PostgreSQL</p>
-          <p>Odoo customization for coordinated patient, doctor, and department management.</p>
-          <ul>
-            <li>Dynamic forms and smart workflows</li>
-            <li>Automated operational stages</li>
-            <li>Centralized hospital records</li>
-          </ul>
-        </article>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" data-proj-filter="all" aria-pressed="true">All <span class="count">3</span></button>
+            <button type="button" class="filter-pill" data-proj-filter="fullstack" aria-pressed="false">Full-Stack</button>
+            <button type="button" class="filter-pill" data-proj-filter="erp" aria-pressed="false">Odoo / ERP</button>
+            <button type="button" class="filter-pill" data-proj-filter="engineering" aria-pressed="false">Engineering</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 01 -->
+          <article class="project-card reveal" data-proj-category="fullstack">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="arch-svg">
+                <defs>
+                  <pattern id="grid-p1" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-opacity="0.07" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="480" height="200" fill="url(#grid-p1)"/>
+                <!-- Client node -->
+                <rect x="28" y="54" width="110" height="92" rx="12" class="svg-box"/>
+                <rect x="40" y="68" width="52" height="6" rx="3" class="svg-accent-fill"/>
+                <rect x="40" y="84" width="86" height="8" rx="4" class="svg-line-fill"/>
+                <rect x="40" y="100" width="70" height="6" rx="3" class="svg-line-fill" opacity="0.65"/>
+                <rect x="40" y="116" width="86" height="16" rx="5" class="svg-accent-soft"/>
+                <text x="53" y="128" class="svg-label-accent">REACT UI</text>
+                <!-- Connector 1 -->
+                <path d="M138 100 H182" class="svg-connector" stroke-dasharray="4 4"/>
+                <circle cx="160" cy="100" r="3.5" class="svg-accent-fill"/>
+                <!-- API + JWT node -->
+                <rect x="182" y="42" width="124" height="116" rx="12" class="svg-box-highlight"/>
+                <text x="200" y="67" class="svg-label-accent">JWT AUTH + API</text>
+                <rect x="198" y="80" width="92" height="18" rx="5" class="svg-chip"/>
+                <text x="212" y="92" class="svg-label">Django REST</text>
+                <rect x="198" y="105" width="92" height="18" rx="5" class="svg-chip"/>
+                <text x="208" y="117" class="svg-label">Donation Flow</text>
+                <rect x="198" y="130" width="92" height="18" rx="5" class="svg-chip"/>
+                <text x="216" y="142" class="svg-label">Admin Core</text>
+                <!-- Connector 2 -->
+                <path d="M306 100 H350" class="svg-connector" stroke-dasharray="4 4"/>
+                <circle cx="328" cy="100" r="3.5" class="svg-accent-fill"/>
+                <!-- DB node -->
+                <rect x="350" y="58" width="102" height="84" rx="12" class="svg-box"/>
+                <ellipse cx="401" cy="82" rx="24" ry="7" class="svg-stroke-accent"/>
+                <path d="M377 82v26c0 3.8 10.7 7 24 7s24-3.2 24-7V82" class="svg-stroke-accent"/>
+                <path d="M377 95c0 3.8 10.7 7 24 7s24-3.2 24-7" class="svg-stroke-accent" opacity="0.6"/>
+                <text x="369" y="131" class="svg-label">PostgreSQL</text>
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-index">01</span>
+                <span class="badge">Full-Stack Platform</span>
+              </div>
+              <h3>Crowdfunding Platform</h3>
+              <p class="project-desc">
+                Full-stack web platform supporting campaign creation, project discovery, secure donations, user authentication, and administration.
+              </p>
+              <ul class="project-points">
+                <li>Token-based authentication with JWT and protected endpoints</li>
+                <li>Complete donation flow and campaign lifecycle management</li>
+                <li>Responsive React frontend decoupled from Django REST backend</li>
+              </ul>
+              <div class="tags">
+                <span>Django</span><span>DRF</span><span>React</span><span>PostgreSQL</span><span>JWT</span><span>REST API</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="crowdfunding">
+                  <span>Technical Overview</span>
+                </button>
+                <a class="text-link" href="#contact" data-select-topic="Full-Stack Web App">Build similar →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card reveal" data-proj-category="erp">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="arch-svg">
+                <defs>
+                  <pattern id="grid-p2" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-opacity="0.07" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="480" height="200" fill="url(#grid-p2)"/>
+                <!-- Stage 1 -->
+                <rect x="26" y="64" width="114" height="72" rx="12" class="svg-box"/>
+                <text x="42" y="88" class="svg-label-accent">01 · INTAKE</text>
+                <text x="42" y="106" class="svg-label">Patient Records</text>
+                <rect x="42" y="116" width="80" height="6" rx="3" class="svg-line-fill"/>
+                <!-- Arrow 1 -->
+                <path d="M140 100 H174" class="svg-connector"/>
+                <path d="M168 95l6 5-6 5" class="svg-stroke-accent"/>
+                <!-- Stage 2 (Odoo Core) -->
+                <rect x="176" y="42" width="132" height="116" rx="12" class="svg-box-highlight"/>
+                <text x="195" y="66" class="svg-label-accent">ODOO WORKFLOW</text>
+                <rect x="192" y="79" width="100" height="20" rx="5" class="svg-chip"/>
+                <text x="206" y="92" class="svg-label">Dynamic Forms</text>
+                <rect x="192" y="105" width="100" height="20" rx="5" class="svg-chip"/>
+                <text x="201" y="118" class="svg-label">Doctor &amp; Depts</text>
+                <rect x="192" y="131" width="100" height="16" rx="5" class="svg-accent-soft"/>
+                <text x="206" y="142" class="svg-label-accent">AUTO STAGES</text>
+                <!-- Arrow 2 -->
+                <path d="M308 100 H342" class="svg-connector"/>
+                <path d="M336 95l6 5-6 5" class="svg-stroke-accent"/>
+                <!-- Stage 3 -->
+                <rect x="344" y="64" width="110" height="72" rx="12" class="svg-box"/>
+                <text x="360" y="88" class="svg-label-accent">CENTRAL DB</text>
+                <text x="360" y="106" class="svg-label">Role Access</text>
+                <rect x="360" y="116" width="76" height="6" rx="3" class="svg-line-fill"/>
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-index">02</span>
+                <span class="badge">Odoo ERP Module</span>
+              </div>
+              <h3>Hospital Management System</h3>
+              <p class="project-desc">
+                Custom Odoo ERP solution built for coordinated patient intake, doctor scheduling, and department administration.
+              </p>
+              <ul class="project-points">
+                <li>Dynamic XML forms and smart automated stage workflows</li>
+                <li>Structured coordination across patients, doctors, and departments</li>
+                <li>Centralized PostgreSQL-backed hospital records and access controls</li>
+              </ul>
+              <div class="tags">
+                <span>Odoo</span><span>Python</span><span>XML</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="hospital">
+                  <span>Technical Overview</span>
+                </button>
+                <a class="text-link" href="#contact" data-select-topic="Odoo / ERP Project">Build similar →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 (Graduation Engineering Capstone — Full-Width Featured Card) -->
+          <article class="project-card project-card-wide reveal" data-proj-category="engineering">
+            <div class="project-visual project-visual-wide" aria-hidden="true">
+              <svg viewBox="0 0 420 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="arch-svg">
+                <defs>
+                  <pattern id="grid-p3" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-opacity="0.07" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="420" height="200" fill="url(#grid-p3)"/>
+                <rect x="28" y="34" width="364" height="132" rx="14" class="svg-box-highlight"/>
+                <circle cx="50" cy="54" r="4" class="svg-accent-fill"/>
+                <text x="64" y="58" class="svg-label-accent">LIVE PATIENT TELEMETRY</text>
+                <text x="374" y="58" text-anchor="end" class="svg-label">GRADE: EXCELLENT</text>
+                <!-- ECG Waveform -->
+                <path d="M46 112 H112 L124 112 L134 86 L146 134 L158 72 L170 124 L180 112 H242 L254 90 L266 130 L278 78 L290 120 L300 112 H374" class="svg-stroke-accent" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="46" y="142" width="96" height="10" rx="5" class="svg-chip"/>
+                <rect x="154" y="142" width="110" height="10" rx="5" class="svg-chip"/>
+                <rect x="276" y="142" width="98" height="10" rx="5" class="svg-accent-soft"/>
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-index">03</span>
+                <span class="badge badge-gold">Graduation Project · Grade: Excellent</span>
+              </div>
+              <h3>Remote Patient Monitoring</h3>
+              <p class="project-desc">
+                B.Sc. Engineering capstone project at the Faculty of Engineering, Benha University, designed to enable continuous remote visibility into patient health metrics and streamline clinical follow-up.
+              </p>
+              <ul class="project-points">
+                <li>Awarded <strong>Grade: Excellent</strong> in Communication &amp; Computer Engineering</li>
+                <li>Combines engineering system design with real-world healthcare monitoring needs</li>
+              </ul>
+              <div class="tags">
+                <span>Communication &amp; Computer Engineering</span><span>Healthcare Monitoring</span><span>Benha University</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="rpm">
+                  <span>Project Overview</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <p>Want to explore more code repositories and ongoing experiments?</p>
+          <a class="btn btn-secondary" href="https://github.com/EngAbdalah" target="_blank" rel="noopener noreferrer">
+            <span>View GitHub Profile</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
 
+    <!-- ==================== 05. SKILLS ==================== -->
     <section id="skills" class="section">
-      <div class="section-heading">
-        <span>05</span><h2>Skills</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group"><h3>Programming</h3><div class="tags"><span>Python</span><span>JavaScript ES6+</span><span>SQL</span><span>XML</span></div></div>
-        <div class="skill-group"><h3>Odoo / ERP</h3><div class="tags"><span>Odoo Development</span><span>Module Development</span><span>Customization</span><span>Workflow Automation</span><span>Dynamic Forms</span></div></div>
-        <div class="skill-group"><h3>Backend</h3><div class="tags"><span>Django</span><span>Django REST Framework</span><span>Flask</span><span>REST API</span></div></div>
-        <div class="skill-group"><h3>Frontend</h3><div class="tags"><span>React</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span></div></div>
-        <div class="skill-group"><h3>Database</h3><div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>SQL Optimization</span></div></div>
-        <div class="skill-group"><h3>DevOps & Tools</h3><div class="tags"><span>Git</span><span>Docker</span><span>Linux</span><span>Bash</span><span>n8n</span></div></div>
-        <div class="skill-group"><h3>APIs & Security</h3><div class="tags"><span>API Integration</span><span>JWT</span><span>OAuth</span><span>Webhooks</span></div></div>
-        <div class="skill-group"><h3>Quality</h3><div class="tags"><span>Manual Testing</span><span>Debugging</span><span>Data Validation</span><span>Data Integrity</span></div></div>
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">05 / TECHNICAL STACK</span>
+            <h2>Skills &amp; Capabilities</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter technical skills">
+            <button type="button" class="filter-pill is-active" data-skill-filter="all" aria-pressed="true">All Areas</button>
+            <button type="button" class="filter-pill" data-skill-filter="backend-erp" aria-pressed="false">ERP &amp; Backend</button>
+            <button type="button" class="filter-pill" data-skill-filter="frontend-mobile" aria-pressed="false">Frontend &amp; Mobile</button>
+            <button type="button" class="filter-pill" data-skill-filter="data-ops-qa" aria-pressed="false">Data, Cloud &amp; QA</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-card is-core reveal" data-skill-category="backend-erp">
+            <div class="skill-head">
+              <h3>Odoo / ERP</h3>
+              <span class="core-badge">Core</span>
+            </div>
+            <div class="tags">
+              <span>Odoo Development</span><span>Module Development</span><span>Customization</span><span>Workflow Automation</span><span>Dynamic Forms</span>
+            </div>
+          </article>
+
+          <article class="skill-card is-core reveal" data-skill-category="backend-erp">
+            <div class="skill-head">
+              <h3>Backend</h3>
+              <span class="core-badge">Core</span>
+            </div>
+            <div class="tags">
+              <span>Django</span><span>Django REST Framework</span><span>Flask</span><span>REST API</span>
+            </div>
+          </article>
+
+          <article class="skill-card is-core reveal" data-skill-category="backend-erp">
+            <div class="skill-head">
+              <h3>Programming</h3>
+              <span class="core-badge">Core</span>
+            </div>
+            <div class="tags">
+              <span>Python</span><span>JavaScript ES6+</span><span>SQL</span><span>XML</span><span>Dart</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend-erp">
+            <div class="skill-head">
+              <h3>APIs &amp; Security</h3>
+            </div>
+            <div class="tags">
+              <span>API Integration</span><span>JWT</span><span>OAuth</span><span>Webhooks</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend-mobile">
+            <div class="skill-head">
+              <h3>Frontend &amp; Mobile</h3>
+            </div>
+            <div class="tags">
+              <span>React</span><span>Flutter</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="data-ops-qa">
+            <div class="skill-head">
+              <h3>Database</h3>
+            </div>
+            <div class="tags">
+              <span>PostgreSQL</span><span>MySQL</span><span>SQL Optimization</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="data-ops-qa">
+            <div class="skill-head">
+              <h3>DevOps &amp; Automation</h3>
+            </div>
+            <div class="tags">
+              <span>n8n</span><span>Docker</span><span>Git</span><span>Linux</span><span>Bash</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="data-ops-qa">
+            <div class="skill-head">
+              <h3>Quality Engineering</h3>
+            </div>
+            <div class="tags">
+              <span>Manual Testing</span><span>Debugging</span><span>Data Validation</span><span>Data Integrity</span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="section-heading">
-        <span>06</span><h2>Education & Training</h2>
-      </div>
-      <div class="education-grid">
-        <article class="edu-card">
-          <p class="period">2018 — 2023</p>
-          <h3>B.Sc. in Communication and Computer Engineering</h3>
-          <p>Faculty of Engineering, Benha University</p>
-          <p class="muted">Graduation Project: Remote Patient Monitoring — Grade: Excellent</p>
-        </article>
-        <article class="edu-card">
-          <p class="period">Mar 2025 — Jun 2025</p>
-          <h3>ITI Intensive Code Camp</h3>
-          <p>Full Stack Development Using Python</p>
-          <p class="muted">Django · REST APIs · Relational Databases · React</p>
-        </article>
+    <!-- ==================== 06. EDUCATION ==================== -->
+    <section id="education" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">06 / CREDENTIALS</span>
+          <h2>Education &amp; Training</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div class="edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <span class="period-date">2018 — 2023</span>
+            </div>
+            <h3>B.Sc. in Communication and Computer Engineering</h3>
+            <p class="edu-org">Faculty of Engineering, Benha University</p>
+            <div class="edu-highlight">
+              <span class="badge badge-gold">Grade: Excellent</span>
+              <span>Graduation Project: Remote Patient Monitoring</span>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div class="edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              </div>
+              <span class="period-date">Mar 2025 — Jun 2025</span>
+            </div>
+            <h3>ITI Intensive Code Camp</h3>
+            <p class="edu-org">Full Stack Development Using Python</p>
+            <div class="tags">
+              <span>Django</span><span>REST APIs</span><span>Relational Databases</span><span>React</span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="cta section">
-      <p class="eyebrow">LET'S BUILD SOMETHING USEFUL</p>
-      <h2>Looking for an engineer who can bridge business requirements and production software?</h2>
-      <a class="btn primary" href="https://wa.me/201153110580?text=Hi Abdallah " target="_blank" rel="noopener">Let's Talk →</a>
+    <!-- ==================== 07. CONTACT & CTA ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-info">
+            <span class="section-index">07 / LET'S WORK TOGETHER</span>
+            <h2>Looking for an engineer who turns business requirements into production software?</h2>
+            <p class="contact-lead">
+              Whether you're hiring for a full-time remote/hybrid engineering role or planning an Odoo ERP customization, backend API, or workflow automation project — let's connect directly.
+            </p>
+
+            <div class="direct-channels">
+              <a class="channel-card channel-whatsapp" href="https://wa.me/201153110580?text=Hi%20Abdallah%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity." target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                </span>
+                <span class="channel-copy">
+                  <strong>WhatsApp Direct</strong>
+                  <span>+20 115 311 0580 · Fastest response</span>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="channel-card">
+                <a class="channel-main" href="mailto:abdalah263200@gmail.com">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+                  </span>
+                  <span class="channel-copy">
+                    <strong>Email</strong>
+                    <span>abdalah263200@gmail.com</span>
+                  </span>
+                </a>
+                <button type="button" class="copy-chip" data-copy="abdalah263200@gmail.com" aria-label="Copy email address">
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <a class="channel-card" href="https://www.linkedin.com/in/abdalah-ahmed-867249215/" target="_blank" rel="noopener noreferrer">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </span>
+                <span class="channel-copy">
+                  <strong>LinkedIn</strong>
+                  <span>Connect professionally</span>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Static Quick Inquiry Composer -->
+          <form class="inquiry-form" id="inquiryForm" novalidate>
+            <div class="form-header">
+              <h3>Send a Quick Brief</h3>
+              <p>Compose a structured message and send it via WhatsApp or Email in one click.</p>
+            </div>
+
+            <div class="form-field">
+              <label for="inquiryTopic">What can I help you with?</label>
+              <select id="inquiryTopic" name="topic">
+                <option value="Full-Time / Remote Role">Full-Time / Remote Role</option>
+                <option value="Odoo / ERP Project">Odoo / ERP Project</option>
+                <option value="Python Backend / API">Python Backend / API</option>
+                <option value="Full-Stack Web App">Full-Stack Web App</option>
+                <option value="n8n Automation & Integration">n8n Automation &amp; Integration</option>
+                <option value="Flutter Mobile App">Flutter Mobile App</option>
+                <option value="DevOps & Cloud">DevOps &amp; Cloud</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="e.g. Sarah Ahmed" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="senderOrg">Company / Role (optional)</label>
+                <input type="text" id="senderOrg" name="org" placeholder="e.g. Tech Recruiter" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="inquiryMessage">Message or Project Details</label>
+              <textarea id="inquiryMessage" name="message" rows="4" placeholder="Share a brief overview of the role, project scope, or timeline..." required></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-channel="whatsapp">
+                <span>Send via WhatsApp</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="sendEmailBtn">
+                <span>Send via Email</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <span>© <span id="year"></span> Abdallah Ahmed</span>
-    <span>Software Engineer · Odoo · Python</span>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">AA</span>
+        <div>
+          <strong>Abdallah Ahmed</strong>
+          <p>Software Engineer · Odoo ERP · Python Backend</p>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span>© <span id="year"></span> Abdallah Ahmed</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Cairo, Egypt</span>
+      </div>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <span class="badge badge-gold" id="modalCategory"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <a class="btn btn-primary" href="#contact" id="modalCta">Discuss a Similar Project →</a>
+        <a class="btn btn-secondary" href="https://github.com/EngAbdalah" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"></path></svg>
+  </button>
+
+  <!-- Accessible Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

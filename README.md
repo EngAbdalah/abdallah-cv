@@ -1,67 +1,27 @@
-# Abdallah Ahmed — CV Website
+# Abdallah Ahmed — Modern Software Engineer Portfolio & CV Website
 
-Modern, responsive, static CV website built with HTML, CSS and vanilla JavaScript.
+Fast, accessible, zero-dependency personal portfolio and interactive CV landing page built with semantic HTML5, modern CSS, and vanilla JavaScript — ready for instant static hosting on GitHub Pages.
 
-## Run locally
+## Key Features & Optimizations
 
-Open `index.html` directly, or run:
+- **Executive Visual System**: Harmonized Dark (Obsidian & Champagne Gold) and Light (Warm Alabaster & Deep Slate) themes with zero-flash theme persistence.
+- **Full Responsive Navigation**: Sticky glassmorphic header, live active-section scrollspy, reading progress indicator, and an accessible slide-out mobile drawer.
+- **Interactive Experience & Projects**: Category filter pills for Work Experience, Featured Projects, and Skills, plus a Technical Overview modal and bespoke lightweight inline SVG architecture schematics.
+- **Multi-Channel Conversion CTAs**: Direct WhatsApp, Email (with one-click copy + toast), LinkedIn, GitHub, Save/Print CV PDF stylesheet (`@media print`), and a static Inquiry Composer that routes structured briefs to WhatsApp or Email without a backend.
+- **Performance & SEO**: Optimized WebP portrait (`~30 KB`, 67% smaller than original JPEG) with progressive JPEG fallback, dedicated favicon, deferred JavaScript, trimmed Google Fonts weights, Open Graph tags, and JSON-LD `Person` structured data.
+
+## Run Locally
+
+Open `index.html` directly, or start a lightweight local server:
 
 ```bash
-python3 -m http.server 8000
+python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000`.
 
 ## Deploy to GitHub Pages
 
-### Option A — User/organization site
+Push to the `main` branch of `EngAbdalah/abdallah-cv`, then verify under **Settings → Pages** that Source is set to `Deploy from a branch` (`main`, `/ (root)`).
 
-Create a repository named:
-
-```text
-EngAbdalah.github.io
-```
-
-Then:
-
-```bash
-git init
-git add .
-git commit -m "Create modern responsive CV website"
-git branch -M main
-git remote add origin https://github.com/EngAbdalah/EngAbdalah.github.io.git
-git push -u origin main
-```
-
-Your site will be available at:
-
-```text
-https://engabdalah.github.io/
-```
-
-### Option B — Normal project repository
-
-Create a repository such as `cv-website`, push the files, then go to:
-
-**GitHub → Repository → Settings → Pages**
-
-Under **Build and deployment** choose:
-
-- Source: `Deploy from a branch`
-- Branch: `main`
-- Folder: `/ (root)`
-
-Save and wait for GitHub Pages to publish.
-
-## Before publishing
-
-Update these values if needed:
-
-- Email
-- Phone
-- GitHub URL
-- LinkedIn URL
-- Job/company information
-- Project links
-
-The website intentionally uses the information from the supplied CV as its content source.
+Live URL: `https://engabdalah.github.io/abdallah-cv/`
